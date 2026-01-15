@@ -1,0 +1,50 @@
+package TernaryOperatoru;
+
+import java.util.Scanner;
+
+public class ifleseTernar3 {
+    static void main() {
+
+        // Kullanicidan uc basamakli pozitif bir tamsayi isteyin
+        // sayi 500 veya daha buyukse rakamlar toplamini hesaplayip yazdirin
+        // sayi 500'den kucukse sayinin 10'lar basamagindaki sayinin karesini yazdirin
+
+        Scanner scanner = new Scanner(System.in);
+        System.out.println("lutfen 3 basamakli bir tamsayi giriniz...");
+        int sayi = scanner.nextInt();
+
+        if (sayi>=500){//623
+            //rakamlar toplamini hesaplayip yazdirin
+            int rakamlarToplami = 0;
+            int birlerbasamagi = 0;
+
+            rakamlarToplami += sayi % 10;
+            sayi /=10; // 62
+
+            rakamlarToplami += sayi % 10;
+            sayi /=10;  //6
+            rakamlarToplami += sayi;
+
+            System.out.println("rkamlar toplami: " + rakamlarToplami);
+
+
+        }else{// 234
+            // sayinin 10'lar basamagindaki rakamin karesini yazdirin
+
+            sayi/=10;  //23
+            int onlarbasamagindekirakam = sayi%10; //3
+            System.out.println("onlar basamagindake rakam karesi: " + onlarbasamagindekirakam);
+
+
+
+
+
+
+        }
+
+
+
+
+
+    }
+}

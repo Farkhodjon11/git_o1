@@ -1,0 +1,38 @@
+package TernaryOperatoru;
+
+import java.util.Scanner;
+
+public class TernaryOperatoru2 {
+    static void main() {
+        //kullanicidan bir tamsayi isteyin I
+        // sayi 100'den buyukse sayiyi 10 azaltin
+        // sayi 100'den buyuk degilse sayiya 20 ekleyin
+
+        Scanner scanner = new Scanner(System.in);
+        System.out.println("lutfen bir tamsayi giriniz...");
+        int sayi = scanner.nextInt();
+
+
+        //if-else ile yapalim
+
+        
+        if (sayi>100){
+            sayi-= 10;
+        }else{
+            sayi+=20;
+        }
+            System.out.println(sayi);
+
+
+
+        //terneryle yapalim
+
+        sayi=sayi>100 ? sayi-10 : sayi+20;
+        System.out.println(sayi);
+
+
+
+
+
+    }
+}

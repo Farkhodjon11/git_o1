@@ -1,0 +1,19 @@
+package TernaryOperatoru;
+
+import java.util.Scanner;
+
+public class TernarySinifegirme4 {
+    static void main() {
+
+        // Kullanicidan notunu alin
+        // 50 veya daha buyukse "Sinifi Gectin", I
+        // 50'den kucukse "Maalesef kaldin" yazdirin.
+
+        Scanner scanner = new Scanner(System.in);
+        System.out.println("lutfen notunuzu giriniz...");
+        double not = scanner.nextDouble();
+
+        System.out.println(not>=50 ? "Sinifi gectin"  :"Maalesef kaldin" );
+
+    }
+}
